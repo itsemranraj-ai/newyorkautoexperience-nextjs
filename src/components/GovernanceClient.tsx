@@ -141,32 +141,32 @@ export default function GovernanceClient() {
               Institutional <span style={{ color: '#E11D48' }}>Governance</span> &amp; Official Filings
             </h1>
 
-            <p style={{ fontSize: '1.1rem', lineHeight: 1.6, color: '#94A3B8', marginBottom: '32px' }}>
+            <p style={{ fontSize: '1.1rem', lineHeight: 1.6, color: '#CBD5E1', marginBottom: '32px' }}>
               The New York Auto Museum and The New York Auto Experience Inc. operate with complete public accountability under our New York State Domestic Not-For-Profit corporate charter and United States Internal Revenue Service 501(c)(3) tax-exempt status.
             </p>
 
             {/* Quick Fiduciary Badges */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '14px', textAlign: 'left' }}>
               <div style={{ backgroundColor: 'rgba(18, 24, 36, 0.85)', backdropFilter: 'blur(16px)', WebkitBackdropFilter: 'blur(16px)', border: '1px solid rgba(255, 255, 255, 0.14)', borderRadius: '8px', padding: '14px 18px' }}>
-                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#94A3B8', letterSpacing: '0.05em' }}>New York State</div>
+                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#CBD5E1', letterSpacing: '0.05em' }}>New York State</div>
                 <div style={{ fontSize: '1rem', fontWeight: 700, color: '#FFFFFF', marginTop: '4px' }}>DOS ID: 6741276</div>
                 <div style={{ fontSize: '0.75rem', color: '#E11D48', marginTop: '2px', fontWeight: 600 }}>● Active &amp; Existing</div>
               </div>
 
               <div style={{ backgroundColor: 'rgba(18, 24, 36, 0.85)', backdropFilter: 'blur(16px)', WebkitBackdropFilter: 'blur(16px)', border: '1px solid rgba(255, 255, 255, 0.14)', borderRadius: '8px', padding: '14px 18px' }}>
-                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#94A3B8', letterSpacing: '0.05em' }}>Federal Tax Status</div>
+                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#CBD5E1', letterSpacing: '0.05em' }}>Federal Tax Status</div>
                 <div style={{ fontSize: '1rem', fontWeight: 700, color: '#FFFFFF', marginTop: '4px' }}>EIN: 92-2822778</div>
                 <div style={{ fontSize: '0.75rem', color: '#E11D48', marginTop: '2px', fontWeight: 600 }}>● 501(c)(3) Public Charity</div>
               </div>
 
               <div style={{ backgroundColor: 'rgba(18, 24, 36, 0.85)', backdropFilter: 'blur(16px)', WebkitBackdropFilter: 'blur(16px)', border: '1px solid rgba(255, 255, 255, 0.14)', borderRadius: '8px', padding: '14px 18px' }}>
-                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#94A3B8', letterSpacing: '0.05em' }}>Contributions</div>
+                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#CBD5E1', letterSpacing: '0.05em' }}>Contributions</div>
                 <div style={{ fontSize: '1rem', fontWeight: 700, color: '#FFFFFF', marginTop: '4px' }}>Tax-Deductible</div>
                 <div style={{ fontSize: '0.75rem', color: '#E11D48', marginTop: '2px', fontWeight: 600 }}>● IRC Section 170</div>
               </div>
 
               <div style={{ backgroundColor: 'rgba(18, 24, 36, 0.85)', backdropFilter: 'blur(16px)', WebkitBackdropFilter: 'blur(16px)', border: '1px solid rgba(255, 255, 255, 0.14)', borderRadius: '8px', padding: '14px 18px' }}>
-                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#94A3B8', letterSpacing: '0.05em' }}>Corporate Legal Counsel</div>
+                <div style={{ fontSize: '0.75rem', textTransform: 'uppercase', color: '#CBD5E1', letterSpacing: '0.05em' }}>Corporate Legal Counsel</div>
                 <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#FFFFFF', marginTop: '4px' }}>Lippes Mathias LLP</div>
                 <div style={{ fontSize: '0.75rem', color: '#E11D48', marginTop: '2px', fontWeight: 600 }}>● New York City Practice</div>
               </div>
@@ -244,7 +244,7 @@ export default function GovernanceClient() {
                     </div>
                   </div>
 
-                  <p style={{ fontSize: '0.92rem', color: '#94A3B8', lineHeight: 1.55 }}>
+                  <p style={{ fontSize: '0.92rem', color: '#CBD5E1', lineHeight: 1.55 }}>
                     {doc.summary}
                   </p>
 
@@ -261,7 +261,7 @@ export default function GovernanceClient() {
                           borderBottom: idx < doc.keyDetails.length - 1 ? '1px solid rgba(255, 255, 255, 0.05)' : 'none',
                         }}
                       >
-                        <span style={{ color: '#64748B' }}>{detail.label}</span>
+                        <span style={{ color: '#CBD5E1' }}>{detail.label}</span>
                         <span style={{ color: '#E2E8F0', fontWeight: 600, textAlign: 'right' }}>{detail.value}</span>
                       </div>
                     ))}
@@ -341,7 +341,7 @@ export default function GovernanceClient() {
                 <h3 style={{ fontSize: '1.3rem', fontWeight: 700, color: '#FFFFFF', marginBottom: '8px' }}>
                   Independent Government &amp; Public Verification
                 </h3>
-                <p style={{ color: '#94A3B8', fontSize: '0.95rem', lineHeight: 1.6, marginBottom: '16px' }}>
+                <p style={{ color: '#CBD5E1', fontSize: '0.95rem', lineHeight: 1.6, marginBottom: '16px' }}>
                   Donors, institutional grantors, and public partners can independently verify our active charter directly with official New York State and United States Federal regulatory authorities:
                 </p>
                 <ul style={{ color: '#CBD5E1', fontSize: '0.9rem', lineHeight: 1.7, paddingLeft: '20px' }}>
@@ -411,7 +411,7 @@ export default function GovernanceClient() {
             >
               <div>
                 <h4 style={{ fontSize: '1.1rem', fontWeight: 700, color: '#FFFFFF' }}>{selectedDoc.title}</h4>
-                <div style={{ fontSize: '0.78rem', color: '#94A3B8' }}>{selectedDoc.jurisdiction} &bull; {selectedDoc.idNumber}</div>
+                <div style={{ fontSize: '0.78rem', color: '#CBD5E1' }}>{selectedDoc.jurisdiction} &bull; {selectedDoc.idNumber}</div>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                 <a

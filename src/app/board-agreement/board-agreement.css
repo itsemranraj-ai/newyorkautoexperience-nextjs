@@ -48,7 +48,7 @@
 }
 
 .agreement-main-subtitle {
-  color: #94A3B8;
+  color: #CBD5E1;
   font-size: 1.1rem;
   line-height: 1.65;
   max-width: 760px;
@@ -109,7 +109,7 @@
   background: transparent;
   border: none;
   border-bottom: 2px solid transparent;
-  color: #94A3B8;
+  color: #CBD5E1;
   font-size: 0.84rem;
   font-weight: 700;
   cursor: pointer;
@@ -163,7 +163,7 @@
 
 .legal-meta-note {
   font-size: 0.9rem;
-  color: #94A3B8;
+  color: #CBD5E1;
   line-height: 1.6;
 }
 
@@ -259,7 +259,7 @@
 
 .tier-commitment-note {
   font-size: 0.82rem;
-  color: #94A3B8;
+  color: #CBD5E1;
   line-height: 1.5;
 }
 
@@ -281,7 +281,7 @@
 
 .signature-section-subtitle {
   font-size: 0.9rem;
-  color: #94A3B8;
+  color: #CBD5E1;
   margin-bottom: 24px;
 }
 
@@ -389,7 +389,7 @@
 .countersig-title {
   font-size: 0.78rem;
   font-weight: 700;
-  color: #64748B;
+  color: #CBD5E1;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin-bottom: 4px;
@@ -404,7 +404,7 @@
 
 .countersig-role {
   font-size: 0.82rem;
-  color: #94A3B8;
+  color: #CBD5E1;
 }
 
 .countersig-script {

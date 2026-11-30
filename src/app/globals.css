@@ -21,8 +21,8 @@
   --color-success: #10B981;        /* Solid Emerald Green */
 
   --color-text-white: #FFFFFF;     /* Solid Pure White */
-  --color-text-muted: #94A3B8;     /* Solid Slate 400 */
-  --color-text-dim: #64748B;       /* Solid Slate 500 */
+  --color-text-muted: #CBD5E1;     /* Solid Slate 400 */
+  --color-text-dim: #CBD5E1;       /* Solid Slate 500 */
   --color-text-dark: #0F172A;      /* Solid Slate 900 */
   --color-text-dark-muted: #475569;/* Solid Slate 600 */
 
@@ -69,6 +69,10 @@ body {
   flex-direction: column;
   background-color: #080A0F;
   position: relative;
+}
+
+p {
+  color: #CBD5E1;
 }
 
 .site-backdrop {

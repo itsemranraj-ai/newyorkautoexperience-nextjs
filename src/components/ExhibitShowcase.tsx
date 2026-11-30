@@ -345,7 +345,7 @@ export default function ExhibitShowcase() {
                     Have an idea for this Pavilion? Send in your exhibit ideas
                   </h4>
                 </div>
-                <p style={{ fontSize: '0.85rem', color: '#94A3B8', margin: '0 0 16px', lineHeight: 1.5 }}>
+                <p style={{ fontSize: '0.85rem', color: '#CBD5E1', margin: '0 0 16px', lineHeight: 1.5 }}>
                   Help shape our permanent exhibits. Your suggestions go directly to Executive Director David Senator.
                 </p>
 

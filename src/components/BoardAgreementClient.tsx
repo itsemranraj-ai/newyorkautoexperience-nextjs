@@ -283,7 +283,7 @@ export default function BoardAgreementClient() {
                 <h2 style={{ color: '#FFFFFF', fontSize: '2rem', fontWeight: 900, marginBottom: '12px' }}>
                   Board Agreement Executed Successfully!
                 </h2>
-                <p style={{ color: '#94A3B8', fontSize: '1.05rem', lineHeight: 1.7, maxWidth: '640px', margin: '0 auto 28px' }}>
+                <p style={{ color: '#CBD5E1', fontSize: '1.05rem', lineHeight: 1.7, maxWidth: '640px', margin: '0 auto 28px' }}>
                   Thank you, <strong style={{ color: '#FFFFFF' }}>{fullName}</strong>. Your official onboarding document and electronic signature for 
                   <strong> {selectedTierObj.role}</strong> have been recorded with cryptographic timestamping.
                 </p>
@@ -298,19 +298,19 @@ export default function BoardAgreementClient() {
                   textAlign: 'left'
                 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '12px', borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: '8px' }}>
-                    <span style={{ color: '#64748B', fontSize: '0.85rem' }}>Certificate ID:</span>
+                    <span style={{ color: '#CBD5E1', fontSize: '0.85rem' }}>Certificate ID:</span>
                     <strong style={{ color: '#E11D48', fontFamily: 'monospace', fontSize: '0.95rem' }}>{executionCert.id}</strong>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '12px', borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: '8px' }}>
-                    <span style={{ color: '#64748B', fontSize: '0.85rem' }}>Date of Execution:</span>
+                    <span style={{ color: '#CBD5E1', fontSize: '0.85rem' }}>Date of Execution:</span>
                     <span style={{ color: '#FFFFFF', fontSize: '0.9rem' }}>{executionCert.date}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '12px', borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: '8px' }}>
-                    <span style={{ color: '#64748B', fontSize: '0.85rem' }}>Board Designation:</span>
+                    <span style={{ color: '#CBD5E1', fontSize: '0.85rem' }}>Board Designation:</span>
                     <span style={{ color: '#FFFFFF', fontSize: '0.9rem', fontWeight: 700 }}>{selectedTierObj.role}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between' }}>
-                    <span style={{ color: '#64748B', fontSize: '0.85rem' }}>Legal Status:</span>
+                    <span style={{ color: '#CBD5E1', fontSize: '0.85rem' }}>Legal Status:</span>
                     <span style={{ color: '#10B981', fontSize: '0.9rem', fontWeight: 700 }}>✓ Verified &amp; Archived</span>
                   </div>
                 </div>
@@ -349,7 +349,7 @@ export default function BoardAgreementClient() {
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px', marginBottom: '36px' }}>
                       <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '20px' }}>
                         <div style={{ fontSize: '1.4rem', marginBottom: '8px' }}>📄 1. Professional Biography</div>
-                        <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
+                        <p style={{ color: '#CBD5E1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
                           Forward a 2-paragraph professional biography by email to our Corporate Secretary at 
                           <strong style={{ color: '#FFFFFF', display: 'block', marginTop: '4px' }}>biography@newyorkautomuseum.com</strong>
                         </p>
@@ -357,7 +357,7 @@ export default function BoardAgreementClient() {
 
                       <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '20px' }}>
                         <div style={{ fontSize: '1.4rem', marginBottom: '8px' }}>🌐 2. LinkedIn Announcement</div>
-                        <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
+                        <p style={{ color: '#CBD5E1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
                           Once onboarded, place a message on LinkedIn announcing your appointment. Forward the link to 
                           <strong style={{ color: '#FFFFFF', display: 'block', marginTop: '4px' }}>biography@newyorkautomuseum.com</strong> for network reposting.
                         </p>
@@ -365,14 +365,14 @@ export default function BoardAgreementClient() {
 
                       <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '20px' }}>
                         <div style={{ fontSize: '1.4rem', marginBottom: '8px' }}>💼 3. Profile Position</div>
-                        <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
+                        <p style={{ color: '#CBD5E1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
                           Add your position to your LinkedIn profile: in the volunteer section or employment section as a concurrent leadership role.
                         </p>
                       </div>
 
                       <div style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', padding: '20px' }}>
                         <div style={{ fontSize: '1.4rem', marginBottom: '8px' }}>📬 4. Tax Receipt Address</div>
-                        <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
+                        <p style={{ color: '#CBD5E1', fontSize: '0.9rem', lineHeight: 1.6, margin: 0 }}>
                           Enter your full mailing address in the signing form below to receive your official 501(c)(3) tax-deductible contribution receipt.
                         </p>
                       </div>
@@ -467,24 +467,24 @@ export default function BoardAgreementClient() {
                       <h4 style={{ color: '#FFFFFF', fontSize: '1.15rem', marginBottom: '12px' }}>
                         💳 Gift &amp; Donation Remittance Options
                       </h4>
-                      <p style={{ color: '#94A3B8', fontSize: '0.88rem', lineHeight: 1.6, marginBottom: '16px' }}>
+                      <p style={{ color: '#CBD5E1', fontSize: '0.88rem', lineHeight: 1.6, marginBottom: '16px' }}>
                         Donations can be settled via Zelle, online credit card, check, or wire transfer:
                       </p>
                       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px' }}>
                         <div>
-                          <span style={{ color: '#64748B', fontSize: '0.78rem', textTransform: 'uppercase' }}>Zelle Remittance:</span>
+                          <span style={{ color: '#CBD5E1', fontSize: '0.78rem', textTransform: 'uppercase' }}>Zelle Remittance:</span>
                           <strong style={{ color: '#FFFFFF', display: 'block', fontSize: '0.9rem' }}>payment@newyorkautoexperience.org</strong>
                         </div>
                         <div>
-                          <span style={{ color: '#64748B', fontSize: '0.78rem', textTransform: 'uppercase' }}>Online / Credit Card:</span>
+                          <span style={{ color: '#CBD5E1', fontSize: '0.78rem', textTransform: 'uppercase' }}>Online / Credit Card:</span>
                           <strong style={{ color: '#FFFFFF', display: 'block', fontSize: '0.9rem' }}>newyorkautoexperience.org/donate</strong>
                         </div>
                         <div>
-                          <span style={{ color: '#64748B', fontSize: '0.78rem', textTransform: 'uppercase' }}>Check by Mail:</span>
+                          <span style={{ color: '#CBD5E1', fontSize: '0.78rem', textTransform: 'uppercase' }}>Check by Mail:</span>
                           <strong style={{ color: '#FFFFFF', display: 'block', fontSize: '0.9rem' }}>767 Broadway #1671, New York, NY 10003</strong>
                         </div>
                         <div>
-                          <span style={{ color: '#64748B', fontSize: '0.78rem', textTransform: 'uppercase' }}>Chase Bank Wire Desk:</span>
+                          <span style={{ color: '#CBD5E1', fontSize: '0.78rem', textTransform: 'uppercase' }}>Chase Bank Wire Desk:</span>
                           <strong style={{ color: '#FFFFFF', display: 'block', fontSize: '0.9rem' }}>Amanda Notaro, VP (716-541-0203)</strong>
                         </div>
                       </div>
@@ -779,7 +779,7 @@ export default function BoardAgreementClient() {
                               style={{
                                 background: sigMode === 'draw' ? '#E11D48' : 'transparent',
                                 border: 'none',
-                                color: sigMode === 'draw' ? '#FFFFFF' : '#94A3B8'
+                                color: sigMode === 'draw' ? '#FFFFFF' : '#CBD5E1'
                               }}
                             >
                               ✍️ Draw Signature
@@ -791,7 +791,7 @@ export default function BoardAgreementClient() {
                               style={{
                                 background: sigMode === 'type' ? '#E11D48' : 'transparent',
                                 border: 'none',
-                                color: sigMode === 'type' ? '#FFFFFF' : '#94A3B8'
+                                color: sigMode === 'type' ? '#FFFFFF' : '#CBD5E1'
                               }}
                             >
                               ⌨️ Type Signature
@@ -820,7 +820,7 @@ export default function BoardAgreementClient() {
                               )}
                             </div>
                             <div className="signature-actions-row">
-                              <span style={{ fontSize: '0.78rem', color: '#64748B' }}>
+                              <span style={{ fontSize: '0.78rem', color: '#CBD5E1' }}>
                                 Interactive Canvas &bull; Touch &amp; Stylus Enabled
                               </span>
                               <button
