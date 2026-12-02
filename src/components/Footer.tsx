@@ -5,6 +5,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export default function Footer() {
+  const [newsletterFirstName, setNewsletterFirstName] = useState('');
+  const [newsletterLastName, setNewsletterLastName] = useState('');
   const [newsletterEmail, setNewsletterEmail] = useState('');
   const [subscribing, setSubscribing] = useState(false);
   const [newsletterStatus, setNewsletterStatus] = useState<{ success?: boolean; message?: string } | null>(null);
@@ -20,11 +22,17 @@ export default function Footer() {
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: newsletterEmail.trim() }),
+        body: JSON.stringify({
+          email: newsletterEmail.trim(),
+          firstName: newsletterFirstName.trim(),
+          lastName: newsletterLastName.trim(),
+        }),
       });
       const data = await res.json();
       if (res.ok && data.success) {
         setNewsletterStatus({ success: true, message: data.message || 'Subscribed successfully!' });
+        setNewsletterFirstName('');
+        setNewsletterLastName('');
         setNewsletterEmail('');
       } else {
         setNewsletterStatus({ success: false, message: data.message || 'Subscription could not be completed.' });
@@ -94,24 +102,53 @@ export default function Footer() {
             <p style={{ fontSize: '0.9rem', color: '#E2E8F0', marginBottom: '14px', lineHeight: 1.6 }}>
               Receive updates on student workshops, free admission days, and exhibit expansions.
             </p>
-            <form className="footer-newsletter-form" onSubmit={handleNewsletter}>
-              <input 
-                type="email" 
-                placeholder="Enter your email" 
-                className="footer-newsletter-input" 
-                value={newsletterEmail}
-                onChange={(e) => setNewsletterEmail(e.target.value)}
-                required 
-                disabled={subscribing}
-              />
-              <button 
-                type="submit" 
-                className="btn btn-primary btn-sm"
-                disabled={subscribing}
-                style={{ opacity: subscribing ? 0.7 : 1 }}
-              >
-                {subscribing ? '...' : 'Join'}
-              </button>
+            <form
+              onSubmit={handleNewsletter}
+              style={{ display: 'flex', flexDirection: 'column', gap: '8px', marginTop: '12px' }}
+            >
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px' }}>
+                <input
+                  type="text"
+                  placeholder="First name (optional)"
+                  aria-label="First name (optional)"
+                  className="footer-newsletter-input"
+                  style={{ minWidth: 0, width: '100%' }}
+                  value={newsletterFirstName}
+                  onChange={(e) => setNewsletterFirstName(e.target.value)}
+                  disabled={subscribing}
+                />
+                <input
+                  type="text"
+                  placeholder="Last name (optional)"
+                  aria-label="Last name (optional)"
+                  className="footer-newsletter-input"
+                  style={{ minWidth: 0, width: '100%' }}
+                  value={newsletterLastName}
+                  onChange={(e) => setNewsletterLastName(e.target.value)}
+                  disabled={subscribing}
+                />
+              </div>
+              <div className="footer-newsletter-form" style={{ marginTop: 0 }}>
+                <input 
+                  type="email" 
+                  placeholder="Enter your email" 
+                  aria-label="Email address"
+                  className="footer-newsletter-input" 
+                  style={{ minWidth: 0 }}
+                  value={newsletterEmail}
+                  onChange={(e) => setNewsletterEmail(e.target.value)}
+                  required 
+                  disabled={subscribing}
+                />
+                <button 
+                  type="submit" 
+                  className="btn btn-primary btn-sm"
+                  disabled={subscribing}
+                  style={{ opacity: subscribing ? 0.7 : 1 }}
+                >
+                  {subscribing ? '...' : 'Join'}
+                </button>
+              </div>
             </form>
             {newsletterStatus && (
               <p style={{

@@ -5,8 +5,10 @@ const WP_ENDPOINT = 'https://admin.newyorkautoexperience.org/wp-admin/admin-ajax
 
 export async function POST(request: Request) {
   try {
-    const { email } = await request.json();
+    const { email, firstName, lastName } = await request.json();
     const cleanEmail = typeof email === 'string' ? email.trim() : '';
+    const cleanFirst = typeof firstName === 'string' ? firstName.trim() : '';
+    const cleanLast = typeof lastName === 'string' ? lastName.trim() : '';
 
     if (!cleanEmail || !cleanEmail.includes('@')) {
       return NextResponse.json(
@@ -15,20 +17,27 @@ export async function POST(request: Request) {
       );
     }
 
+    const hasName = Boolean(cleanFirst || cleanLast);
+    const fullName = [cleanFirst, cleanLast].filter(Boolean).join(' ');
+
     // Forward simultaneously to Salesforce Web-to-Lead CRM (grouped under Newsletter with .com)
     await submitToSalesforce({
-      firstName: 'Newsletter',
-      lastName: 'Subscriber',
+      firstName: hasName ? cleanFirst : 'Newsletter',
+      lastName: hasName ? (cleanLast || 'Subscriber') : 'Subscriber',
       email: cleanEmail,
       phone: '',
       company: 'NYAE Newsletter Subscriber',
       leadSource: 'Newsletter',
-      description: 'Subscribed to The New York Auto Experience (.org) newsletter via website footer.',
+      description: hasName
+        ? `Subscribed to The New York Auto Experience (.org) newsletter via website footer. Name: ${fullName}`
+        : 'Subscribed to The New York Auto Experience (.org) newsletter via website footer.',
     }).catch((err) => console.warn('[Salesforce .org Newsletter] Forwarding error:', err));
 
     const formPayload = new URLSearchParams({
       email: cleanEmail,
     });
+    if (cleanFirst) formPayload.set('first_name', cleanFirst);
+    if (cleanLast) formPayload.set('last_name', cleanLast);
 
     const postBody = new URLSearchParams({
       action: 'fluentform_submit',
